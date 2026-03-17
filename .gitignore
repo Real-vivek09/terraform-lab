@@ -1,0 +1,35 @@
+# Terraform files
+**/.terraform/
+**/.terraform.lock.hcl
+**/terraform.tfstate
+**/terraform.tfstate.*
+**/tfplan
+**/tfplan_*
+**/.terraformrc
+**/crash.log
+**/crash.*.log
+**/override.tf
+**/override.tf.json
+**/override_*.tf
+**/override_*.tf.json
+
+# Local files
+**/.DS_Store
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+*.iml
+
+# Generated files
+*.txt
+!*.tf
+!*.md
+
+# OS specific
+Thumbs.db
+
+# Temporary files
+*.log
+*.tmp
